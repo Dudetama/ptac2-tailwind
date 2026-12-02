@@ -51,7 +51,7 @@ export default function ReservationForm() {
             value={email}
             onChange={handleChange}
             placeholder="nome@exemplo.com"
-            className="focus:ring-2 focus:ring-amber-500"
+            className="focus:ring-2 focus:ring-teal-500"
           />
           {error && <p className="text-sm text-red-600">{error}</p>}
           {confirmation && <p className="text-sm text-green-700">{confirmation}</p>}

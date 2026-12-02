@@ -32,7 +32,7 @@ export default function BookCard({ book, isLoaned, onLend }) {
       <CardContent className="space-y-2">
         <div className="flex h-24 items-center justify-center">
           {/* Capa placeholder: cresce quando o mouse passa no card */}
-          <div className="flex h-20 w-14 items-center justify-center rounded bg-amber-600 text-2xl font-bold text-white transition-transform group-hover:scale-110">
+          <div className="flex h-20 w-14 items-center justify-center rounded bg-teal-600 text-2xl font-bold text-white transition-transform group-hover:scale-110">
             {title.charAt(0)}
           </div>
         </div>

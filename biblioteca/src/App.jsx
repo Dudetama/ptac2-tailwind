@@ -40,7 +40,7 @@ export default function App() {
   return (
     // A classe "dark" fica neste elemento raiz
     <div className={darkMode ? "dark" : ""}>
-      <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+     <div className="min-h-screen bg-teal-50 text-slate-900 dark:bg-teal-950 dark:text-slate-100">
         <Header
           loanCount={loans.length}
           darkMode={darkMode}

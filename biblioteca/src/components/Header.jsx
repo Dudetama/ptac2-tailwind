@@ -11,7 +11,7 @@ export default function Header({ loanCount, darkMode, onToggleTheme }) {
 
       <div className="flex items-center gap-3">
         {/* Template string com o total */}
-        <span className="rounded bg-amber-200 px-2 py-1 text-sm text-amber-900 dark:bg-amber-800 dark:text-amber-100">
+        <span className="rounded bg-teal-200 px-2 py-1 text-sm text-teal-900 dark:bg-teal-800 dark:text-teal-100">
           {`Empréstimos (${loanCount})`}
         </span>
         <Button variant="outline" size="sm" onClick={onToggleTheme}>
